@@ -1,0 +1,43 @@
+{
+  "name": "zachcianka",
+  "version": "1.1.0",
+  "private": true,
+  "license": "MIT",
+  "workspaces": [
+    "apps/*"
+  ],
+  "type": "module",
+  "scripts": {
+    "dev": "./scripts/worktree-env --with-port --exec -- bun run --cwd apps/web vite dev --host 127.0.0.1 --strictPort",
+    "preview": "./scripts/worktree-env --with-port --exec -- bun run --cwd apps/web preview --inspector-port 0",
+    "build": "bun run --cwd apps/web build",
+    "deploy": "bun scripts/cloudflare.ts deploy",
+    "check:release": "bun scripts/check-release.ts",
+    "check:public": "bun scripts/publication.ts",
+    "verify": "./scripts/check",
+    "check": "./scripts/check",
+    "lint": "oxlint -D no-unused-vars -D eqeqeq scripts && bun run --cwd apps/api lint && bun run --cwd apps/web lint",
+    "typecheck": "tsc -p tsconfig.json && bun run --cwd apps/api typecheck && bun run --cwd apps/web typecheck",
+    "knip": "knip --no-progress",
+    "test": "bun test ./scripts && bun run --cwd apps/api test && bun run test:calendar",
+    "test:calendar": "bun run --cwd apps/api tsx --tsconfig ../web/tsconfig.json --test ../web/src/lib/calendar.test.ts ../web/src/lib/calendar-component.test.tsx",
+    "test:e2e": "./scripts/worktree-env --exec -- bun run --cwd apps/web test:e2e",
+    "db:migrate:local": "bun run --cwd apps/web wrangler d1 migrations apply zachcianka-prod --local --config wrangler.jsonc",
+    "db:migrate:remote": "bun scripts/cloudflare.ts d1 migrations apply DB --remote",
+    "knip:check": "knip --no-progress --include unlisted,unresolved,binaries"
+  },
+  "devDependencies": {
+    "@ast-grep/cli": "latest",
+    "@types/bun": "latest",
+    "@types/node": "^26.0.0",
+    "knip": "^6.55.0",
+    "oxlint": "1.83.0",
+    "typescript": "7.0.2"
+  },
+  "engines": {
+    "node": ">=26.11.1"
+  },
+  "trustedDependencies": [
+    "@ast-grep/cli"
+  ]
+}

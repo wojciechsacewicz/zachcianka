@@ -1,0 +1,14 @@
+[fmt]
+sortImports = true
+sortPackageJson = true
+sortTailwindcss = true
+
+[lint.rules]
+eqeqeq = ["error", "smart"]
+no-unused-vars = "error"
+
+[test]
+onlyFailures = true
+
+[install]
+linker = "isolated"

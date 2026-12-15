@@ -1,0 +1,15 @@
+@media not (any-pointer: coarse) {
+  .composer .composer-add button.take-photo,
+  .message-upload button.take-photo {
+    display: none;
+  }
+}
+@media (any-pointer: coarse) {
+  .composer .composer-add button {
+    flex: 1;
+    flex-direction: column;
+    gap: 4px;
+    padding-block: 4px;
+    overflow-wrap: anywhere;
+  }
+}

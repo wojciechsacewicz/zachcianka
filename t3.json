@@ -1,0 +1,28 @@
+{
+  "$schema": "https://t3.codes/schema/t3.json",
+  "defaultThreadEnvMode": "worktree",
+  "scripts": [
+    {
+      "name": "Setup worktree",
+      "command": "./scripts/setup-worktree",
+      "icon": "configure",
+      "runOnWorktreeCreate": true,
+      "async": false
+    },
+    {
+      "name": "Fix edits",
+      "command": "./scripts/check --fix",
+      "icon": "lint"
+    },
+    {
+      "name": "Check edits",
+      "command": "./scripts/check --worktree",
+      "icon": "lint"
+    },
+    {
+      "name": "Check",
+      "command": "./scripts/check",
+      "icon": "test"
+    }
+  ]
+}

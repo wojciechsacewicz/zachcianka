@@ -1,0 +1,99 @@
+.connections .account-row {
+  justify-content: flex-start;
+}
+.connections .account-row svg:last-child:not(:only-child),
+.connection-identity svg {
+  color: var(--muted);
+  margin-inline-start: auto;
+}
+.connection-row,
+.connection-identity,
+.connection-decision,
+.connection-add,
+.connection-members {
+  display: flex;
+  align-items: center;
+  min-width: 0;
+}
+.connection-row {
+  padding: 6px 10px 6px 16px;
+  min-height: 64px;
+}
+.connection-identity {
+  flex: 1;
+  gap: 12px;
+  min-height: 48px;
+  text-align: start;
+  padding-inline-end: 6px;
+}
+.connection-emoji {
+  flex: none;
+  width: 42px;
+  font-size: 30px;
+  text-align: center;
+}
+.connection-label {
+  min-width: 0;
+}
+.connection-label strong,
+.connection-label small {
+  display: block;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+.connection-label strong {
+  font-weight: 550;
+}
+.connection-label small {
+  color: var(--muted);
+  font-size: 14px;
+  margin-top: 2px;
+}
+.connection-row .icon-button {
+  color: var(--accent);
+}
+.connections-incoming .connection-row {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 8px;
+  padding: 12px 16px;
+}
+.connection-decision,
+.connection-add,
+.connection-members {
+  gap: 8px;
+}
+.connection-decision button {
+  flex: 1;
+  font-size: 15px;
+  padding: 8px;
+}
+.connection-members {
+  flex-wrap: wrap;
+  font-variant-numeric: tabular-nums;
+}
+.connection-members small {
+  width: 100%;
+}
+.connection-members button {
+  max-width: 100%;
+  padding: 8px 12px;
+  font-size: 15px;
+  overflow-wrap: anywhere;
+}
+.connection-add {
+  align-items: flex-start;
+}
+.connection-add button {
+  margin-top: 24px;
+  min-height: 48px;
+}
+@media (min-width: 620px) {
+  .connections-incoming .connection-row {
+    grid-template-columns: minmax(0, 1fr) auto;
+  }
+  .connection-decision button {
+    padding-inline: 16px;
+  }
+}

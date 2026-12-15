@@ -1,0 +1,14 @@
+/TARGET.md export-ignore private
+.env export-ignore private
+.env.* export-ignore private
+.env.example -export-ignore -private
+.dev.vars.example -export-ignore -private
+.dev.vars export-ignore private
+.dev.vars.* export-ignore private
+*.sqlite export-ignore private
+*.sqlite-* export-ignore private
+*.pem export-ignore private
+*.key export-ignore private
+wrangler.production.jsonc export-ignore private
+**/.wrangler/** export-ignore private
+**/secrets/** export-ignore private

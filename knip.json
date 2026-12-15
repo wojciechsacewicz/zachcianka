@@ -1,0 +1,18 @@
+{
+  "$schema": "https://unpkg.com/knip@6/schema.json",
+  "workspaces": {
+    ".": {
+      "entry": ["scripts/*.ts"],
+      "project": ["scripts/**/*.ts"],
+      "ignoreDependencies": ["@ast-grep/cli"]
+    },
+    "apps/api": {
+      "entry": ["scripts/*.ts", "src/**/*.test.ts"],
+      "project": ["scripts/**/*.ts", "src/**/*.ts"]
+    },
+    "apps/web": {
+      "entry": ["src/main.tsx", "src/**/*.test.{ts,tsx}"],
+      "project": ["src/**/*.{ts,tsx}", "e2e/**/*.ts", "*.config.ts"]
+    }
+  }
+}

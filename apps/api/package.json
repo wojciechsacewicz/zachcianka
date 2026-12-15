@@ -1,0 +1,26 @@
+{
+  "name": "@zachcianka/api",
+  "version": "1.1.0",
+  "private": true,
+  "license": "MIT",
+  "type": "module",
+  "exports": { ".": "./src/app.ts", "./types": "./src/push.ts", "./emoji": "./src/emoji.ts", "./order": "./src/order.ts" },
+  "scripts": {
+    "typecheck": "tsc --noEmit -p tsconfig.json",
+    "test": "tsx --test src/**/*.test.ts",
+    "push:setup": "tsx scripts/setup-push.ts",
+    "lint": "oxlint src scripts"
+  },
+  "dependencies": {
+    "@mmmike/web-push": "1.3.0",
+    "@modelcontextprotocol/server": "2.3.1",
+    "effect": "4.0.4",
+    "zod": "4.6.7"
+  },
+  "devDependencies": {
+    "@cloudflare/workers-types": "5.20261013.1",
+    "miniflare": "5.20261208.1",
+    "oxlint": "1.83.0",
+    "tsx": "4.23.15"
+  }
+}

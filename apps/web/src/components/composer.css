@@ -1,0 +1,493 @@
+.composer,
+.composer-fields,
+.sticky-expanded {
+  display: grid;
+  min-width: 0;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 16px;
+  color: var(--ink);
+  font-family: inherit;
+}
+.composer-group {
+  min-width: 0;
+  border-radius: 17px;
+  background: var(--fill);
+  padding-inline: 14px;
+}
+.composer-group > * + * {
+  border-top: 0.5px solid var(--line);
+}
+.composer-group .date-picker-field {
+  padding-block: 4px;
+  font-size: 1rem;
+  font-weight: 400;
+}
+.composer-group .date-trigger {
+  font-size: 1rem;
+}
+.composer-group .date-trigger {
+  background: transparent;
+  padding-inline: 0;
+}
+.composer-group .setting-row {
+  background: transparent;
+  padding-inline: 0;
+  min-height: 52px;
+}
+.composer-group .setting-row-label {
+  flex: 1;
+}
+.composer-group .setting-row > svg {
+  color: var(--muted);
+}
+.composer-group .wish-rich-content {
+  padding-block: 12px;
+}
+.composer-label,
+.composer-tools,
+.composer-add,
+.paper-colors,
+.sticky-expanded-bar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+}
+.composer-label {
+  font-size: 14px;
+  font-weight: 550;
+}
+.composer small,
+.composer-label small {
+  color: var(--muted);
+  font-weight: 400;
+}
+.composer :is(input:not(.switch), textarea, select) {
+  font-size: 16px;
+}
+.rich-editor textarea,
+.composer-preview {
+  box-sizing: border-box;
+  width: 100%;
+  display: block;
+  line-height: 1.45;
+  background: transparent;
+  border: none;
+  padding: 2px 0 10px;
+  color: var(--ink);
+  border-radius: 4px;
+  resize: none;
+  font-family: inherit;
+  min-height: 3lh;
+  max-height: 44dvh;
+  overflow-y: auto;
+  overscroll-behavior: contain;
+}
+.rich-editor textarea::placeholder,
+.composer-paste::placeholder {
+  color: var(--muted);
+}
+:root:not([data-pointer]) .rich-editor textarea:focus-visible {
+  outline: 1px solid var(--accent);
+  outline-offset: 3px;
+}
+.composer-tools {
+  border-top: 0.5px solid var(--line);
+  margin-inline: -8px;
+}
+.composer
+  :is(.composer-label, .composer-tools, .composer-add, .paper-colors)
+  button {
+  min-width: 44px;
+  min-height: 44px;
+  padding: 0;
+  border: none;
+  background: transparent;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  color: var(--accent);
+  font: inherit;
+  font-weight: 550;
+  border-radius: 10px;
+}
+.composer .composer-tools button {
+  color: var(--ink);
+  flex: 1;
+}
+.composer-add {
+  font-size: 14px;
+  gap: 0 8px;
+}
+.composer-paste {
+  max-width: 100%;
+  width: 100%;
+  min-height: 46px;
+  border-radius: 14px;
+  padding: 9px 12px;
+  border: none;
+  color: var(--ink);
+  background: var(--fill);
+  text-overflow: ellipsis;
+}
+.composer-paste {
+  background: var(--surface);
+}
+.composer-photos :is(.error, .composer-paste, small) {
+  display: block;
+  margin-bottom: 12px;
+}
+.composer-thumbs {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 10px;
+  padding-block: 14px;
+}
+.composer-thumbs figure {
+  position: relative;
+  margin: 0;
+}
+.composer-thumbs img {
+  display: block;
+  width: 100%;
+  aspect-ratio: 1;
+  object-fit: cover;
+  border-radius: 12px;
+}
+.composer-thumbs .icon-button {
+  position: absolute;
+  top: -6px;
+  right: -6px;
+  border-radius: 50%;
+  min-width: 28px;
+  min-height: 28px;
+  width: 28px;
+  height: 28px;
+  padding: 0;
+  background: var(--surface);
+  color: var(--ink);
+  box-shadow: 0 1px 5px #0002;
+}
+.composer-thumbs .icon-button::after {
+  content: "";
+  position: absolute;
+  inset: -8px;
+}
+.composer
+  :is(.composer-tools, .composer-add, .composer-label, .paper-colors)
+  button,
+.paper-note {
+  touch-action: manipulation;
+  -webkit-tap-highlight-color: transparent;
+  user-select: none;
+  cursor: pointer;
+}
+.composer
+  :is(.composer-tools, .composer-add, .composer-label, .paper-colors)
+  button:active,
+.paper-note:active {
+  opacity: 0.7;
+}
+.paper-scope .dropdown-trigger {
+  font-weight: 550;
+  background: var(--surface);
+}
+.paper-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(min(43%, 165px), 1fr));
+  gap: 18px 14px;
+  padding: 18px 3px;
+}
+.paper-empty {
+  text-align: center;
+  color: var(--muted);
+  margin: 36px 0;
+}
+[data-paper="yellow"] {
+  --paper: #ffeda5;
+}
+[data-paper="pink"] {
+  --paper: #ffd1d6;
+}
+[data-paper="blue"] {
+  --paper: #c6e4ff;
+}
+[data-paper="green"] {
+  --paper: #cbecc4;
+}
+[data-paper="lilac"] {
+  --paper: #e6d7ff;
+}
+.paper-note {
+  display: flex;
+  flex-direction: column;
+  align-items: stretch;
+  min-width: 0;
+  gap: 7px;
+  padding: 14px;
+  min-height: 160px;
+  text-align: start;
+  border: 0;
+  border-radius: 6px 6px 17px 6px;
+  color: #252421;
+  background:
+    linear-gradient(168deg, #fff4, transparent 45%, #00000005), var(--paper);
+  box-shadow:
+    inset 0 0 0 0.5px #0000000d,
+    0 2px 3px #2119050a,
+    0 7px 12px -8px #21190538;
+  overflow-wrap: anywhere;
+}
+.paper-note img {
+  width: 100%;
+  aspect-ratio: 2.2;
+  object-fit: cover;
+  border-radius: 5px;
+}
+.paper-note h3,
+.paper-note span,
+.paper-note small {
+  margin: 0;
+  display: -webkit-box;
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 2;
+  overflow: hidden;
+  line-height: 1.3;
+}
+.paper-note h3 {
+  font-size: 17px;
+  letter-spacing: -0.025em;
+}
+.paper-note span {
+  -webkit-line-clamp: 4;
+  font-size: 14px;
+  white-space: pre-line;
+}
+.paper-note:has(img) span {
+  -webkit-line-clamp: 2;
+}
+.paper-note small {
+  margin-top: auto;
+  padding-top: 6px;
+  font-size: 12px;
+  opacity: 0.72;
+  -webkit-line-clamp: 1;
+}
+.paper-colors {
+  justify-content: center;
+  gap: 5px;
+}
+.paper-colors span {
+  width: 31px;
+  height: 31px;
+  border-radius: 50%;
+  background: var(--paper);
+  color: #252421;
+  display: grid;
+  place-items: center;
+  box-shadow: inset 0 0 0 0.5px #0002;
+}
+.paper-colors [aria-pressed="true"] span {
+  outline: 2px solid var(--accent);
+  outline-offset: 2px;
+}
+.sticky-content {
+  border-radius: 16px;
+  background: color-mix(in srgb, var(--paper) 16%, var(--surface));
+  border-top: 5px solid var(--paper);
+  padding: 16px;
+}
+.sticky-content:empty {
+  display: none;
+}
+.sticky-expanded-bar {
+  gap: 10px;
+}
+.sticky-expanded-bar .secondary {
+  flex: 1;
+}
+.paper-photo,
+.rich-note-page img {
+  width: 100%;
+  display: block;
+  height: auto;
+  border-radius: 12px;
+}
+.paper-photo {
+  margin-top: 12px;
+}
+.markdown,
+.wish-rich-content {
+  min-width: 0;
+  line-height: 1.48;
+  overflow-wrap: anywhere;
+}
+.markdown :is(h1, h2, h3, h4, h5, h6),
+.rich-note-page h3 {
+  line-height: 1.24;
+  margin: 1em 0 0.45em;
+  font-size: 1.13em;
+}
+.markdown h1 {
+  font-size: 1.45em;
+}
+.markdown h2 {
+  font-size: 1.25em;
+}
+.markdown :is(p, ol, ul, blockquote, pre),
+.rich-note-page :is(p, ol, ul, figure) {
+  margin: 0.6em 0;
+}
+.markdown :is(ul, ol) {
+  padding-inline-start: 1.4em;
+}
+.markdown ul {
+  list-style: disc;
+}
+.markdown ol {
+  list-style: decimal;
+}
+.markdown li > :is(ol, ul) {
+  margin: 0;
+}
+.markdown blockquote {
+  padding-inline-start: 12px;
+  border-inline-start: 3px solid var(--accent);
+}
+.markdown pre {
+  white-space: pre-wrap;
+  background: var(--fill);
+  padding: 10px;
+  border-radius: 9px;
+}
+:is(.markdown, .rich-note-page) a {
+  color: var(--accent);
+  text-decoration: underline;
+  text-underline-offset: 0.15em;
+}
+:is(.markdown, .rich-note-page) > :first-child {
+  margin-top: 0;
+}
+:is(.markdown, .rich-note-page) > :last-child {
+  margin-bottom: 0;
+}
+.rich-note-page :is(small, figcaption) {
+  font-size: 13px;
+  color: var(--muted);
+}
+.rich-note-page :is(ul, ol) {
+  list-style: none;
+  padding: 0;
+}
+.rich-note-ingredients label,
+.rich-note-steps li,
+.rich-note-tip {
+  display: flex;
+  align-items: baseline;
+  gap: 10px;
+}
+.rich-note-ingredients label {
+  align-items: center;
+  min-height: 44px;
+  cursor: pointer;
+  border-bottom: 0.5px solid var(--line);
+}
+.rich-note-ingredients input {
+  flex: none;
+  width: 21px;
+  height: 21px;
+  accent-color: var(--accent);
+}
+.rich-note-ingredients input:checked + span {
+  text-decoration: line-through;
+  color: var(--muted);
+}
+.rich-note-steps li + li {
+  margin-top: 12px;
+}
+.rich-note-step-number {
+  flex: none;
+  color: var(--accent);
+  font-weight: 650;
+}
+.rich-note-tip,
+.rich-note-card {
+  margin-block: 12px;
+  padding: 12px;
+  background: var(--fill);
+  border-radius: 14px;
+}
+.rich-note-gallery {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 10px;
+}
+.rich-note-gallery :is(img, .rich-note-image-gate) {
+  aspect-ratio: 1.25;
+  object-fit: cover;
+}
+.rich-note-image-gate {
+  display: grid;
+  place-content: center;
+  gap: 4px;
+  width: 100%;
+  min-height: 120px;
+  padding: 16px;
+  border-radius: 14px;
+  background: var(--fill);
+  color: var(--ink);
+  text-align: center;
+  overflow-wrap: anywhere;
+}
+.rich-note-image-gate small {
+  color: var(--accent);
+  font-size: 14px;
+}
+.rich-note-table-scroll {
+  overflow-x: auto;
+}
+.rich-note-table-scroll table {
+  width: 100%;
+  border-collapse: collapse;
+}
+.rich-note-table-scroll :is(th, td) {
+  min-width: 100px;
+  padding: 9px;
+  border-bottom: 0.5px solid var(--line);
+  text-align: start;
+}
+@media (prefers-reduced-motion: no-preference) {
+  .paper-note {
+    transition:
+      scale 145ms cubic-bezier(0.23, 1, 0.32, 1),
+      opacity 145ms;
+  }
+  .paper-note:active {
+    scale: 0.975;
+  }
+}
+@media (hover: hover) and (pointer: fine) {
+  .composer :is(.composer-tools, .composer-add, .composer-label) button:hover {
+    background: var(--fill);
+  }
+  .paper-note:hover {
+    box-shadow: 0 5px 16px -6px #21190555;
+  }
+}
+.composer-paste:empty::before {
+  content: attr(data-placeholder);
+  color: var(--muted);
+  pointer-events: none;
+}
+.link-entry {
+  flex-wrap: nowrap;
+}
+.link-entry input {
+  width: 100%;
+  flex: 1;
+  background: none;
+  border: 0;
+  padding: 10px 8px;
+  min-height: 44px;
+}

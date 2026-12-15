@@ -1,0 +1,42 @@
+.profile-bio {
+  max-width: 36ch;
+  margin: 8px 0 0;
+  white-space: pre-wrap;
+  color: var(--ink);
+  line-height: 1.4;
+}
+
+.profile-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin: 8px 0 20px;
+}
+.profile-actions button {
+  flex: 1 1 max-content;
+  max-width: 100%;
+  overflow-wrap: anywhere;
+}
+
+.profile-editor fieldset {
+  padding: 0;
+  border: 0;
+}
+.profile-editor .field :is(input, textarea) {
+  font-size: max(16px, 1rem);
+}
+.profile-editor textarea {
+  width: 100%;
+  resize: vertical;
+  padding: 12px;
+  border: 0;
+  border-radius: 14px;
+  background: var(--fill);
+  color: var(--ink);
+  font-weight: 400;
+  line-height: 1.4;
+}
+.profile-hint {
+  font-weight: 400;
+  color: var(--muted);
+}

@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="324" viewBox="0 0 1200 324" role="img" aria-labelledby="brand">
+<title id="brand">Zachcianka</title>
+<defs>
+
+    <linearGradient id="ocean" x1="0" x2=".28" y1="0" y2="1">
+      <stop stop-color="#43bbff"/><stop offset="1" stop-color="#0047cd"/>
+    </linearGradient>
+    <linearGradient id="ribbon" x1=".8" y1="0" x2=".2" y2="1">
+      <stop stop-color="#78ceff"/><stop offset=".45" stop-color="#eaffff"/><stop offset="1" stop-color="#62baff"/>
+    </linearGradient>
+
+<linearGradient id="sky" x1="0" x2="1" y1="0" y2=".8"><stop stop-color="#092471"/><stop offset=".54" stop-color="#0059d5"/><stop offset="1" stop-color="#29aaff"/></linearGradient>
+<radialGradient id="sun" cx="98%" cy="0%" r="77%"><stop stop-color="#a1f4ff" stop-opacity=".85"/><stop offset="1" stop-color="#379eff" stop-opacity="0"/></radialGradient>
+<linearGradient id="rim" x1=".2" y1="0" x2=".8" y2="1"><stop stop-color="white"/><stop offset=".45" stop-color="#a5eaff" stop-opacity=".4"/><stop offset="1" stop-color="#c5eaff" stop-opacity=".75"/></linearGradient>
+<clipPath id="frame"><rect width="1200" height="324" rx="38"/></clipPath>
+<path id="spark" fill="white" d="M0 -21 Q2 -3 20 0 Q2 2 0 21 Q-2 2 -20 0 Q-2 -3 0 -21Z"/>
+<pattern id="t1" width="16" height="16" patternUnits="userSpaceOnUse"><path d="M0 0h4v4h-4Z" fill="#cbfbff"/></pattern><pattern id="t2" width="16" height="16" patternUnits="userSpaceOnUse"><path d="M0 0h4v4h-4ZM8 8h4v4h-4Z" fill="#cbfbff"/></pattern><pattern id="t3" width="16" height="16" patternUnits="userSpaceOnUse"><path d="M0 0h4v4h-4ZM8 0h4v4h-4ZM8 8h4v4h-4Z" fill="#cbfbff"/></pattern><pattern id="t4" width="16" height="16" patternUnits="userSpaceOnUse"><path d="M0 0h4v4h-4ZM8 0h4v4h-4ZM0 8h4v4h-4ZM8 8h4v4h-4Z" fill="#cbfbff"/></pattern><pattern id="t5" width="16" height="16" patternUnits="userSpaceOnUse"><path d="M0 0h4v4h-4ZM8 0h4v4h-4ZM4 4h4v4h-4ZM0 8h4v4h-4ZM8 8h4v4h-4Z" fill="#cbfbff"/></pattern><pattern id="t6" width="16" height="16" patternUnits="userSpaceOnUse"><path d="M0 0h4v4h-4ZM8 0h4v4h-4ZM4 4h4v4h-4ZM0 8h4v4h-4ZM8 8h4v4h-4ZM12 12h4v4h-4Z" fill="#cbfbff"/></pattern><pattern id="t7" width="16" height="16" patternUnits="userSpaceOnUse"><path d="M0 0h4v4h-4ZM8 0h4v4h-4ZM4 4h4v4h-4ZM12 4h4v4h-4ZM0 8h4v4h-4ZM8 8h4v4h-4ZM12 12h4v4h-4Z" fill="#cbfbff"/></pattern><pattern id="t8" width="16" height="16" patternUnits="userSpaceOnUse"><path d="M0 0h4v4h-4ZM8 0h4v4h-4ZM4 4h4v4h-4ZM12 4h4v4h-4ZM0 8h4v4h-4ZM8 8h4v4h-4ZM4 12h4v4h-4ZM12 12h4v4h-4Z" fill="#cbfbff"/></pattern><pattern id="t9" width="16" height="16" patternUnits="userSpaceOnUse"><path d="M0 0h4v4h-4ZM4 0h4v4h-4ZM8 0h4v4h-4ZM4 4h4v4h-4ZM12 4h4v4h-4ZM0 8h4v4h-4ZM8 8h4v4h-4ZM4 12h4v4h-4ZM12 12h4v4h-4Z" fill="#cbfbff"/></pattern><pattern id="t10" width="16" height="16" patternUnits="userSpaceOnUse"><path d="M0 0h4v4h-4ZM4 0h4v4h-4ZM8 0h4v4h-4ZM4 4h4v4h-4ZM12 4h4v4h-4ZM0 8h4v4h-4ZM8 8h4v4h-4ZM12 8h4v4h-4ZM4 12h4v4h-4ZM12 12h4v4h-4Z" fill="#cbfbff"/></pattern><pattern id="t11" width="16" height="16" patternUnits="userSpaceOnUse"><path d="M0 0h4v4h-4ZM4 0h4v4h-4ZM8 0h4v4h-4ZM12 0h4v4h-4ZM4 4h4v4h-4ZM12 4h4v4h-4ZM0 8h4v4h-4ZM8 8h4v4h-4ZM12 8h4v4h-4ZM4 12h4v4h-4ZM12 12h4v4h-4Z" fill="#cbfbff"/></pattern><pattern id="t12" width="16" height="16" patternUnits="userSpaceOnUse"><path d="M0 0h4v4h-4ZM4 0h4v4h-4ZM8 0h4v4h-4ZM12 0h4v4h-4ZM4 4h4v4h-4ZM12 4h4v4h-4ZM0 8h4v4h-4ZM4 8h4v4h-4ZM8 8h4v4h-4ZM12 8h4v4h-4ZM4 12h4v4h-4ZM12 12h4v4h-4Z" fill="#cbfbff"/></pattern><pattern id="t13" width="16" height="16" patternUnits="userSpaceOnUse"><path d="M0 0h4v4h-4ZM4 0h4v4h-4ZM8 0h4v4h-4ZM12 0h4v4h-4ZM0 4h4v4h-4ZM4 4h4v4h-4ZM12 4h4v4h-4ZM0 8h4v4h-4ZM4 8h4v4h-4ZM8 8h4v4h-4ZM12 8h4v4h-4ZM4 12h4v4h-4ZM12 12h4v4h-4Z" fill="#cbfbff"/></pattern><pattern id="t14" width="16" height="16" patternUnits="userSpaceOnUse"><path d="M0 0h4v4h-4ZM4 0h4v4h-4ZM8 0h4v4h-4ZM12 0h4v4h-4ZM0 4h4v4h-4ZM4 4h4v4h-4ZM12 4h4v4h-4ZM0 8h4v4h-4ZM4 8h4v4h-4ZM8 8h4v4h-4ZM12 8h4v4h-4ZM4 12h4v4h-4ZM8 12h4v4h-4ZM12 12h4v4h-4Z" fill="#cbfbff"/></pattern><pattern id="t15" width="16" height="16" patternUnits="userSpaceOnUse"><path d="M0 0h4v4h-4ZM4 0h4v4h-4ZM8 0h4v4h-4ZM12 0h4v4h-4ZM0 4h4v4h-4ZM4 4h4v4h-4ZM8 4h4v4h-4ZM12 4h4v4h-4ZM0 8h4v4h-4ZM4 8h4v4h-4ZM8 8h4v4h-4ZM12 8h4v4h-4ZM4 12h4v4h-4ZM8 12h4v4h-4ZM12 12h4v4h-4Z" fill="#cbfbff"/></pattern>
+</defs>
+<g clip-path="url(#frame)">
+<rect width="1200" height="324" fill="url(#sky)"/>
+<rect width="1200" height="324" fill="url(#sun)"/>
+<path d="M-20 288.84 Q290 190 636 271T1240 118V334H-20Z" fill="url(#t1)" opacity=".23"/><path d="M-20 295.68 Q290 202 636 283T1240 130V334H-20Z" fill="url(#t2)" opacity=".23"/><path d="M-20 302.52 Q290 214 636 295T1240 142V334H-20Z" fill="url(#t3)" opacity=".23"/><path d="M-20 309.36 Q290 226 636 307T1240 154V334H-20Z" fill="url(#t4)" opacity=".23"/><path d="M-20 316.2 Q290 238 636 319T1240 166V334H-20Z" fill="url(#t5)" opacity=".23"/><path d="M-20 323.04 Q290 250 636 331T1240 178V334H-20Z" fill="url(#t6)" opacity=".23"/><path d="M-20 329.88 Q290 262 636 343T1240 190V334H-20Z" fill="url(#t7)" opacity=".23"/><path d="M-20 336.72 Q290 274 636 355T1240 202V334H-20Z" fill="url(#t8)" opacity=".23"/><path d="M-20 343.56 Q290 286 636 367T1240 214V334H-20Z" fill="url(#t9)" opacity=".23"/><path d="M-20 350.4 Q290 298 636 379T1240 226V334H-20Z" fill="url(#t10)" opacity=".23"/><path d="M-20 357.24 Q290 310 636 391T1240 238V334H-20Z" fill="url(#t11)" opacity=".23"/><path d="M-20 364.08 Q290 322 636 403T1240 250V334H-20Z" fill="url(#t12)" opacity=".23"/><path d="M-20 370.91999999999996 Q290 334 636 415T1240 262V334H-20Z" fill="url(#t13)" opacity=".23"/><path d="M-20 377.76 Q290 346 636 427T1240 274V334H-20Z" fill="url(#t14)" opacity=".23"/><path d="M-20 384.6 Q290 358 636 439T1240 286V334H-20Z" fill="url(#t15)" opacity=".23"/>
+<g transform="translate(0 12) rotate(-18 960 60)" fill="none" stroke="#dcfaff" opacity=".18">
+<rect x="689" y="-135" width="680" height="375" rx="188" stroke-width="1.6"/>
+<rect x="713" y="-111" width="632" height="327" rx="165" stroke-width="1.2"/>
+<rect x="737" y="-87" width="584" height="279" rx="141"/>
+</g>
+<use href="#spark" transform="translate(953 68.03999999999999) scale(0.95)"/><use href="#spark" transform="translate(1098 165.24) scale(1.5)"/><use href="#spark" transform="translate(849 223.55999999999997) scale(0.5)"/><use href="#spark" transform="translate(1019 255.96) scale(0.65)"/><use href="#spark" transform="translate(1170 38.879999999999995) scale(0.45)"/><use href="#spark" transform="translate(64 51.84) scale(0.4)"/>
+<g transform="translate(88 91) scale(0.277)">
+<rect x="-7" y="12" width="526" height="526" rx="137" fill="#041747" opacity=".34"/>
+<rect width="512" height="512" rx="132" fill="url(#ocean)" stroke="url(#rim)" stroke-width="8"/>
+<path d="M135 316 301 145l79 39-163 176-82 21z" fill="url(#ribbon)"/>
+  <path d="M111 173q0-61 61-61h196q24 0 24 24v12q0 17-17 36l-27 29q4-27-30-27H111z" fill="white"/>
+  <path d="M400 338q0 62-63 62H142q-24 0-24-24v-14q0-22 23-45l21-22q-5 30 33 30h205z" fill="white"/>
+
+</g>
+<g fill="#fff" font-family="Lato,Arial,DejaVu Sans,sans-serif">
+<text x="267" y="202" font-size="116" font-weight="900" letter-spacing="-5.5">Zachcianka</text>
+
+</g>
+</g></svg>

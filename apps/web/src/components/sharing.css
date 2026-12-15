@@ -1,0 +1,181 @@
+.sharing {
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+.sharing :is(button, .share-color) {
+  touch-action: manipulation;
+  -webkit-user-select: none;
+  user-select: none;
+}
+.sharing input {
+  font-size: 16px;
+}
+.sharing small,
+.sharing .share-status {
+  display: block;
+  font-size: 13px;
+  color: var(--muted);
+}
+.sharing .share-status:empty {
+  display: none;
+}
+.sharing .share-fields {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 12px;
+  min-width: 0;
+}
+.sharing .share-row,
+.sharing .share-access,
+.sharing .share-color,
+.sharing .share-contact {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  min-height: 44px;
+}
+.sharing .share-row {
+  justify-content: space-between;
+  flex-wrap: wrap;
+  row-gap: 2px;
+}
+.sharing .share-contacts {
+  display: flex;
+  gap: 8px;
+  overflow-x: auto;
+  overscroll-behavior-x: contain;
+  scroll-snap-type: x proximity;
+  scrollbar-width: none;
+  padding: 3px;
+  margin: -3px;
+}
+.sharing .share-contact {
+  flex: none;
+  max-width: min(215px, 85%);
+  scroll-snap-align: start;
+  border: 1px solid transparent;
+  background: var(--fill);
+  border-radius: 16px;
+  padding: 8px 14px 8px 9px;
+  color: var(--ink);
+  text-align: start;
+  font-size: 15px;
+}
+.sharing .share-contact[aria-pressed="true"] {
+  border-color: var(--accent);
+  background: color-mix(in srgb, var(--accent) 10%, var(--surface));
+}
+.sharing .share-avatar {
+  display: grid;
+  place-items: center;
+  flex: 0 0 34px;
+  height: 34px;
+  border-radius: 50%;
+  background: var(--surface);
+  font-weight: 600;
+}
+.sharing .share-name {
+  min-width: 0;
+  flex: 1;
+}
+.sharing .share-name strong {
+  font-weight: 550;
+}
+.sharing .share-name :is(strong, small) {
+  display: block;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+.sharing .share-group {
+  border-radius: 16px;
+  background: var(--fill);
+  padding-inline: 12px;
+}
+.sharing .share-group .share-row {
+  width: 100%;
+  padding: 8px 0;
+  background: transparent;
+  text-align: start;
+  color: var(--ink);
+  border: 0;
+}
+.sharing .share-group .share-row:not(:first-child) {
+  border-top: 1px solid var(--line);
+}
+.sharing .share-group button.disclosure-toggle {
+  min-height: 50px;
+  font-weight: 550;
+}
+.sharing .disclosure-toggle svg {
+  color: var(--muted);
+}
+.sharing .share-access {
+  gap: 2px;
+  margin-right: -6px;
+}
+.sharing .share-access .dropdown-trigger {
+  font-size: 14px;
+}
+.sharing :is(.icon-button, .dropdown-trigger) {
+  min-width: 44px;
+  min-height: 44px;
+}
+.sharing .share-group .share-name {
+  min-width: min(110px, 100%);
+}
+.sharing .share-group .share-name :is(strong, small) {
+  white-space: normal;
+}
+.sharing .share-color {
+  flex: 1;
+}
+.sharing .share-actions {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 10px;
+}
+.sharing :is(.share-contact, button.share-row):active {
+  opacity: 0.65;
+}
+@media (prefers-reduced-motion: no-preference) {
+  .sharing .share-contact {
+    transition: transform 120ms var(--ease-out);
+  }
+  .sharing .share-contact:active {
+    transform: scale(0.97);
+  }
+}
+.sharing .share-options {
+  display: grid;
+  min-width: 0;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 8px;
+}
+.sharing .share-recipients {
+  padding: 0 12px 12px;
+  background: var(--fill);
+  border-radius: 16px;
+}
+.sharing .share-recipients strong {
+  flex: 1;
+  min-width: 0;
+}
+.sharing .share-recipients small {
+  margin-top: 4px;
+}
+.sharing .share-permission {
+  margin-top: -8px;
+}
+.sharing .share-connections {
+  justify-self: start;
+  min-height: 44px;
+  text-align: start;
+  border: none;
+  background: transparent;
+  padding: 0;
+  font-size: 14px;
+  color: var(--ink);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}

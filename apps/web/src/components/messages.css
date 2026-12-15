@@ -1,0 +1,151 @@
+.inbox-compose .inbox-editor {
+  padding: 4px 16px 6px;
+  gap: 0;
+}
+.inbox-editor .composer-thumbs {
+  grid-template-columns: minmax(0, 1fr);
+}
+.inbox-editor .composer-thumbs img,
+.inbox-page .inbox-photo {
+  display: block;
+  width: 100%;
+  aspect-ratio: auto;
+  max-height: 42dvh;
+  object-fit: contain;
+  border-radius: 12px;
+  background: var(--fill);
+}
+
+.inbox-panel { min-width: 0; }
+.message-heading,
+.message-sender {
+  display: grid;
+  align-items: center;
+  gap: 12px;
+  grid-template-columns: auto minmax(0, 1fr);
+}
+.message-heading {
+  padding: 12px 16px;
+}
+.message-heading .account-input {
+  padding: 0;
+}
+.message-heading input {
+  min-height: 44px;
+  font-weight: 650;
+}
+.message-heading input::placeholder {
+  color: var(--muted);
+}
+.message-icon {
+  display: block;
+  flex: none;
+  border-radius: 11px;
+  object-fit: cover;
+}
+.message-picker {
+  display: contents;
+}
+.message-picker button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  background: transparent;
+  color: var(--accent);
+  min-height: 44px;
+  min-width: 44px;
+  padding: 0;
+  border: none;
+  border-radius: 12px;
+}
+.icon-reveal {
+  grid-area: 2 / 1 / 3 / -1;
+}
+.message-icons {
+  display: grid;
+  grid-template-columns: repeat(5, minmax(44px, 1fr));
+  gap: 8px 4px;
+  padding-block: 4px;
+}
+.message-icons button[aria-pressed="true"] {
+  background: var(--tint);
+}
+.message-icons img {
+  width: 36px;
+  height: 36px;
+  border-radius: 9px;
+}
+.message-upload {
+  grid-column: 1 / -1;
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 0 12px;
+}
+.message-upload button {
+  gap: 6px;
+}
+.message-extras .disclosure-toggle {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 12px 16px;
+  min-height: 48px;
+  width: 100%;
+  color: var(--accent);
+  font-size: 15px;
+  font-weight: 550;
+}
+.message-extras .account-input {
+  padding: 8px 16px 16px;
+  gap: 6px;
+}
+.message-extras .account-input input {
+  min-height: 44px;
+  padding-inline: 12px;
+  border-radius: 12px;
+  background: var(--fill);
+}
+.message-heading .account-input {
+  display: block;
+  min-width: 0;
+}
+.message-heading .message-picker > button .message-icon {
+  width: 40px;
+  height: 40px;
+}
+.message-heading .message-picker > button {
+  gap: 3px;
+  min-width: 56px;
+}
+.message-picker > button svg {
+  transition: transform 165ms var(--ease-out);
+}
+.message-picker > button[aria-expanded=true] svg {
+  transform: rotate(180deg);
+}
+.inbox-editor .composer-photos {
+  border-top: 0;
+  padding-top: 0;
+}
+.inbox-compose .rich-editor textarea {
+  min-height: 3lh;
+  height: clamp(80px, 13dvh, 132px);
+}
+.inbox-compose .account-recipient {
+  padding-block: 12px;
+}
+.inbox-compose .primary {
+  margin-top: 14px;
+}
+@media (max-width: 899px) {
+  .inbox-compose .primary {
+    margin-top: 12px;
+  }
+  .inbox-compose .message-heading {
+    padding-block: 8px;
+  }
+  .inbox-compose .rich-editor textarea {
+    height: calc(3lh + 12px);
+  }
+}
